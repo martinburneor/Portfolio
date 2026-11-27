@@ -14,6 +14,8 @@ export const SITE = {
     en: 'docs/CV/CV_Martin_Burneo_Romero_EN.pdf',
     es: 'docs/CV/CV_Martin_Burneo_Romero_ES.pdf',
   },
+  // Profile photo for the About page (e.g. 'assets/img/profile.jpg', portrait ~4:5). Empty = hidden.
+  photo: '',
   // Visitor stats (optional, free, no cookies): create a site at https://www.goatcounter.com
   // and put its code here, e.g. 'martinburneo' for martinburneo.goatcounter.com. Empty = off.
   goatcounter: '',
@@ -89,6 +91,9 @@ function syncLangUI() {
 
 renderHeader();
 renderFooter();
+document.querySelectorAll('[data-profile-photo]').forEach((img) => {
+  if (SITE.photo) { img.src = SITE.photo; img.hidden = false; }
+});
 document.addEventListener('langchange', syncLangUI);
 initI18n();
 loadAnalytics();

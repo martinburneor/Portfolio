@@ -19,3 +19,6 @@ desktop.ini
 
 # Tooling
 node_modules/
+
+# Private CV versions (with phone number) — never publish
+docs/CV/private/
