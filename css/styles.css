@@ -4,6 +4,22 @@
    5. Components   6. Pages   7. Lightbox   8. Motion
    ========================================================= */
 
+/* ---------- 0. Fonts (self-hosted, latin subset, variable weight) ---------- */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+  src: url("../assets/fonts/space-grotesk-latin.woff2") format("woff2");
+}
+
 /* ---------- 1. Tokens ---------- */
 :root {
   --bg: #f4f3ef;
@@ -13,7 +29,7 @@
   --line: #d9d6cf;
   --accent: #a3262a;          /* same red as the CV */
   --accent-fg: #ffffff;
-  --overlay: rgba(10, 10, 10, 0.94);
+  --overlay: rgba(8, 8, 8, 0.985);
 
   --font-display: "Space Grotesk", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
@@ -173,6 +189,7 @@ html.i18n-pending [data-i18n] { visibility: hidden; }
 .hero-statement { font-size: var(--step-1); color: var(--muted); max-width: 38ch; margin-top: var(--space-m); line-height: 1.45; }
 .hero-banner { margin-top: var(--space-l); }
 .hero-banner img { width: 100%; aspect-ratio: 1800 / 318; object-fit: cover; border-radius: var(--radius); }
+@media (max-width: 600px) { .hero-banner img { aspect-ratio: 2.6 / 1; } }
 .intro-grid { display: grid; gap: var(--space-l); grid-template-columns: 1fr; }
 @media (min-width: 800px) { .intro-grid { grid-template-columns: 1fr 1.4fr; } }
 .lead { font-size: var(--step-1); line-height: 1.5; }
@@ -194,6 +211,7 @@ html.i18n-pending [data-i18n] { visibility: hidden; }
 .project-text .btn-row { margin-top: var(--space-m); }
 .about-contact { margin-top: var(--space-l); }
 .about-contact .eyebrow { margin-bottom: 0.25rem; }
+.contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
 .entry-link { margin: 0.5rem 0 0; }
 .back-link { display: inline-block; margin-bottom: var(--space-m); font-size: var(--step--1); font-weight: 600; text-decoration: none; }
 .back-link::before { content: "← "; }

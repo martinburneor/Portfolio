@@ -7,8 +7,8 @@ export const SITE = {
   name: 'Martin Burneo Romero',
   email: 'martinburneor@gmail.com',
   github: 'https://github.com/martinburneor',
+  linkedin: 'https://www.linkedin.com/in/martin-burneo-a83448440',
   // Add more profiles here; they appear in the footer automatically.
-  // linkedin: 'https://www.linkedin.com/in/…',
   // instagram: 'https://www.instagram.com/…',
   cv: {
     en: 'docs/CV/CV_Martin_Burneo_Romero_EN.pdf',

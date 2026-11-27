@@ -24,7 +24,8 @@ const paragraphs = (value) => {
 const coverSrc = (p) => p.cover || (p.images?.[0] && `${base(p)}thumbs/${p.images[0].file}`) || '';
 
 // ---------- cards ----------
-function card(p, i) {
+// `tag` keeps the heading order valid: h3 under the home page's h2, h2 directly under the Work page's h1.
+function card(p, i, tag = 'h3') {
   const meta = [catLabel(p.categories[0]), p.year].filter(Boolean).join(' · ');
   return `
     <a class="card reveal" style="--i:${i}" href="project.html?id=${encodeURIComponent(p.id)}">
@@ -32,7 +33,7 @@ function card(p, i) {
         <img src="${esc(coverSrc(p))}" alt="${esc(loc(p.coverAlt))}" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async" width="800" height="600">
       </div>
       <div class="card-body">
-        <h3 class="card-title">${esc(loc(p.title))}</h3>
+        <${tag} class="card-title">${esc(loc(p.title))}</${tag}>
         <span class="card-meta">${esc(meta)}</span>
       </div>
     </a>`;
@@ -40,7 +41,7 @@ function card(p, i) {
 
 function renderFeatured(el, projects) {
   const featured = projects.filter((p) => p.featured);
-  el.innerHTML = (featured.length ? featured : projects).slice(0, 6).map(card).join('');
+  el.innerHTML = (featured.length ? featured : projects).slice(0, 6).map((p, i) => card(p, i)).join('');
 }
 
 // ---------- projects page ----------
@@ -56,7 +57,7 @@ function renderIndex(filtersEl, gridEl, projects) {
     </button>`).join('');
 
   const list = activeCat === 'all' ? projects : projects.filter((p) => p.categories.includes(activeCat));
-  gridEl.innerHTML = list.length ? list.map(card).join('') : `<p class="empty">${esc(t('filter.empty'))}</p>`;
+  gridEl.innerHTML = list.length ? list.map((p, i) => card(p, i, 'h2')).join('') : `<p class="empty">${esc(t('filter.empty'))}</p>`;
 
   filtersEl.onclick = (e) => {
     const btn = e.target.closest('button[data-cat]');
@@ -70,14 +71,14 @@ function renderIndex(filtersEl, gridEl, projects) {
 }
 
 // ---------- project page ----------
-function videoBlock(v, p) {
+function videoBlock(v, p, n) {
   const title = loc(v.title) || loc(p.title);
   const poster = v.poster || `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg`;
   return `
     <figure class="video">
       <div class="video-frame">
         <button type="button" class="video-facade" data-youtube="${esc(v.youtube)}" data-title="${esc(title)}">
-          <img src="${esc(poster)}" alt="" loading="lazy">
+          <img src="${esc(poster)}" alt="" loading="${n < 2 ? 'eager' : 'lazy'}">
           <span class="play" aria-hidden="true"></span>
           <span class="visually-hidden">${esc(t('project.playVideo'))}: ${esc(title)}</span>
         </button>
@@ -94,7 +95,7 @@ function galleryBlock(p) {
         return `
         <button type="button" class="gallery-item reveal${wide ? ' is-wide' : ''}" style="--i:${Math.min(i, 8)}" data-index="${i}">
           <img src="${esc(base(p))}thumbs/${esc(im.file)}" alt="${esc(loc(im.alt))}"
-               ${im.w ? `width="${im.w}" height="${im.h}"` : ''} loading="lazy" decoding="async">
+               ${im.w ? `width="${im.w}" height="${im.h}"` : ''} ${i < 3 ? `loading="eager"${i === 0 ? ' fetchpriority="high"' : ''}` : 'loading="lazy"'} decoding="async">
         </button>`;
       }).join('')}
     </div>`;
@@ -148,7 +149,7 @@ function renderProject(el, projects) {
           ${links ? `<div class="btn-row">${links}</div>` : ''}
         </div>
 
-        ${p.videos?.length ? `<div class="videos">${p.videos.map((v) => videoBlock(v, p)).join('')}</div>` : ''}
+        ${p.videos?.length ? `<div class="videos">${p.videos.map((v, n) => videoBlock(v, p, n)).join('')}</div>` : ''}
         ${p.images?.length ? galleryBlock(p) : ''}
 
         ${projects.length > 1 ? `

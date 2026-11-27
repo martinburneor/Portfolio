@@ -4,8 +4,8 @@
 //   npm run images -- <project-id> -> processes only docs/proyectos/<project-id>/
 //
 // Source:  docs/proyectos/<id>/*.jpg|jpeg|png|webp|tif   (originals, not committed)
-// Output:  assets/projects/<id>/full/01.jpg    (max 2000px long edge)
-//          assets/projects/<id>/thumbs/01.jpg  (max 800px long edge)
+// Output:  assets/projects/<id>/full/01.jpg     (max 2000px long edge)
+//          assets/projects/<id>/thumbs/01.jpg   (max 800px long edge)
 //
 // Files are numbered in natural order (img_2 comes before img_10).
 // At the end it prints a JSON "images" array to paste into data/projects.json
