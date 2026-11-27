@@ -69,31 +69,36 @@
       "year": 2024,
       "featured": true,
       "title": {
-        "en": "Final Photography Project",
-        "es": "Proyecto Final de Fotografía"
+        "en": "Andean Landscapes",
+        "es": "Paisajes andinos"
       },
       "course": {
-        "en": "Photography",
-        "es": "Fotografía"
+        "en": "Photography 1",
+        "es": "Fotografía 1"
       },
       "role": {
-        "en": "Photography & editing",
-        "es": "Fotografía y edición"
+        "en": "Photography & post-production",
+        "es": "Fotografía y posproducción"
       },
-      "tools": [],
+      "tools": [
+        "Nikon 1 V1",
+        "Nikkor 10–30 mm",
+        "Adobe Lightroom",
+        "Adobe Photoshop"
+      ],
       "cover": "assets/projects/fotografia-final/thumbs/06.jpg",
       "coverAlt": {
         "en": "Snow-capped volcano rising above a plain, with clouds on its slopes",
         "es": "Volcán nevado que se alza sobre una llanura, con nubes en sus laderas"
       },
       "description": {
-        "en": [
-          "A black-and-white series of 18 photographs of the Ecuadorian Andes: páramo grasslands, snow-capped volcanoes, forests and wide valleys under shifting clouds.",
-          "Final project for the photography course, December 2024."
-        ],
         "es": [
-          "Una serie en blanco y negro de 18 fotografías de los Andes ecuatorianos: pajonales del páramo, volcanes nevados, bosques y valles amplios bajo nubes cambiantes.",
-          "Proyecto final de la materia de fotografía, diciembre de 2024."
+          "Proyecto final de la materia Fotografía 1: una serie en blanco y negro de 18 fotografías de paisaje andino en los alrededores de Quito. Recorre páramos, volcanes nevados, bosques y valles de la Reserva Ecológica Antisana, el Parque Nacional Cotopaxi y la Reserva Ecológica Los Ilinizas.",
+          "Las fotografías fueron tomadas con una cámara Nikon 1 V1 y un lente Nikkor 10–30 mm, con posproducción en Lightroom y Photoshop."
+        ],
+        "en": [
+          "Final project for the Photography 1 course: a black-and-white series of 18 Andean landscape photographs taken around Quito, Ecuador. It moves through the páramo grasslands, snow-capped volcanoes, forests and valleys of the Antisana Ecological Reserve, Cotopaxi National Park and Los Ilinizas Ecological Reserve.",
+          "Shot on a Nikon 1 V1 with a Nikkor 10–30 mm lens, and post-produced in Lightroom and Photoshop."
         ]
       },
       "images": [

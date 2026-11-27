@@ -132,7 +132,7 @@ The originals of `fotografia-final` are git-ignored. For a new project, add its 
 - [ ] Other photography and video projects
 
 **To verify (drafts written from the CV and the files):**
-- Photography project: real title? Course name? Tools (camera, Lightroom/Photoshop)?
+- ~~Photography project~~ ✅ confirmed and updated (title "Paisajes andinos / Andean Landscapes" proposed, change it if you prefer another)
 - ~~Health clips~~ ✅ confirmed and updated
 
 ### Phase 2: Visual design (base built, ready for your adjustments)
