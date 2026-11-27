@@ -93,12 +93,12 @@
       },
       "description": {
         "es": [
-          "Proyecto final de la materia Fotografía 1: una serie en blanco y negro de 18 fotografías de paisaje andino en los alrededores de Quito, tomadas en la Reserva Ecológica Antisana, el Parque Nacional Cotopaxi y la Reserva Ecológica Los Ilinizas.",
+          "Proyecto final de la materia Fotografía 1: una serie en blanco y negro de 18 fotografías de paisaje andino en los alrededores de Quito, tomadas en su mayoría en la Reserva Ecológica Antisana, el Parque Nacional Cotopaxi y la Reserva Ecológica Los Ilinizas.",
           "Inspirada en la fotografía de paisaje de Ansel Adams, la serie busca mostrar la belleza natural de la región y la majestad de los volcanes que rodean la ciudad: páramos, cumbres nevadas, bosques y valles bajo nubes cambiantes.",
           "Las fotografías fueron tomadas con una cámara Nikon 1 V1 y un lente Nikkor 10–30 mm, con posproducción en Lightroom y Photoshop."
         ],
         "en": [
-          "Final project for the Photography 1 course: a black-and-white series of 18 Andean landscape photographs taken around Quito, Ecuador, in the Antisana Ecological Reserve, Cotopaxi National Park and Los Ilinizas Ecological Reserve.",
+          "Final project for the Photography 1 course: a black-and-white series of 18 Andean landscape photographs taken around Quito, Ecuador, mostly in the Antisana Ecological Reserve, Cotopaxi National Park and Los Ilinizas Ecological Reserve.",
           "Inspired by Ansel Adams's landscape photography, the series sets out to show the region's natural beauty and the majesty of the volcanoes that surround the city: páramo grasslands, snow-capped peaks, forests and valleys under shifting clouds.",
           "Shot on a Nikon 1 V1 with a Nikkor 10–30 mm lens, and post-produced in Lightroom and Photoshop."
         ]
@@ -190,7 +190,7 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Iliniza Sur, the southern peak of the Ilinizas, between green hills and trees under an overcast sky, in Los Ilinizas Ecological Reserve",
+            "en": "Iliniza Sur between green hills and trees under an overcast sky, in Los Ilinizas Ecological Reserve",
             "es": "El Iliniza Sur entre colinas verdes y árboles bajo un cielo encapotado, en la Reserva Ecológica Los Ilinizas"
           }
         },
@@ -217,7 +217,7 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "The north and south peaks of the Ilinizas emerging from the clouds behind tall páramo grass, in Los Ilinizas Ecological Reserve",
+            "en": "Iliniza Norte and Iliniza Sur emerging from the clouds behind tall páramo grass, in Los Ilinizas Ecological Reserve",
             "es": "El Iliniza Norte y el Iliniza Sur emergen entre las nubes detrás del pajonal, en la Reserva Ecológica Los Ilinizas"
           }
         },
@@ -226,7 +226,7 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Footpath through páramo grass toward the cloud-covered north and south peaks of the Ilinizas, in Los Ilinizas Ecological Reserve",
+            "en": "Footpath through páramo grass toward the cloud-covered Iliniza Norte and Iliniza Sur, in Los Ilinizas Ecological Reserve",
             "es": "Sendero entre el pajonal hacia el Iliniza Norte y el Iliniza Sur, cubiertos de nubes, en la Reserva Ecológica Los Ilinizas"
           }
         },
@@ -244,8 +244,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "The north and south peaks of the Ilinizas above a valley of fields and small houses, in Los Ilinizas Ecological Reserve",
-            "es": "El Iliniza Norte y el Iliniza Sur sobre un valle de campos y pequeñas casas, en la Reserva Ecológica Los Ilinizas"
+            "en": "Iliniza Norte and Iliniza Sur above a valley of fields and small houses, seen from a dirt road off the E35 highway",
+            "es": "El Iliniza Norte y el Iliniza Sur sobre un valle de campos y pequeñas casas, vistos desde un camino de tierra que sale de la vía E35"
           }
         },
         {
