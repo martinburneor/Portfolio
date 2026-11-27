@@ -167,10 +167,10 @@ Built:
 - [x] Optional visitor stats: set `goatcounter` in `js/main.js` → `SITE` (off until you add your code)
 
 Your part (launch):
-- [ ] Add the site URL to the GitHub repo: repo page → ⚙ next to "About" → Website (needs the `martinburneor` account)
-- [ ] Add it to LinkedIn: Profile → Contact info → Website, and Featured → Add link
+- [x] Add the site URL to the GitHub repo: repo page → ⚙ next to "About" → Website (needs the `martinburneor` account)
+- [x] Add it to LinkedIn: Profile → Contact info → Website, and Featured → Add link
 - [ ] Post on LinkedIn / Instagram (drafts provided in the chat)
-- [ ] Google Search Console (free): add property `https://martinburneor.github.io/Portfolio/` (URL prefix), verify with the HTML-file method, submit `sitemap.xml`
+- [x] Google Search Console (free): add property `https://martinburneor.github.io/Portfolio/` (URL prefix), verify with the HTML-file method, submit `sitemap.xml`
 - [ ] Optional: GoatCounter account → put the code in `SITE.goatcounter`
 - [ ] Optional, later: custom domain (~$10–15/year) → Settings → Pages → Custom domain
 
