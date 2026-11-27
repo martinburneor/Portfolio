@@ -132,7 +132,7 @@ The originals of `fotografia-final` are git-ignored. For a new project, add its 
 - [ ] Other photography and video projects
 
 **To verify (drafts written from the CV and the files):**
-- ~~Photography project~~ ✅ confirmed and updated (title "Paisajes andinos / Andean Landscapes" proposed, change it if you prefer another)
+- ~~Photography project~~ ✅ confirmed and updated (Ansel Adams reference, intent, and location in every caption added)
 - ~~Health clips~~ ✅ confirmed and updated
 
 ### Phase 2: Visual design (base built, ready for your adjustments)

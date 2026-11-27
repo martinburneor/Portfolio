@@ -88,16 +88,18 @@
       ],
       "cover": "assets/projects/fotografia-final/thumbs/06.jpg",
       "coverAlt": {
-        "en": "Snow-capped volcano rising above a plain, with clouds on its slopes",
-        "es": "Volcán nevado que se alza sobre una llanura, con nubes en sus laderas"
+        "en": "Snow-capped volcano rising above a plain, with clouds on its slopes, in Cotopaxi National Park",
+        "es": "Volcán nevado que se alza sobre una llanura, con nubes en sus laderas, en el Parque Nacional Cotopaxi"
       },
       "description": {
         "es": [
-          "Proyecto final de la materia Fotografía 1: una serie en blanco y negro de 18 fotografías de paisaje andino en los alrededores de Quito. Recorre páramos, volcanes nevados, bosques y valles de la Reserva Ecológica Antisana, el Parque Nacional Cotopaxi y la Reserva Ecológica Los Ilinizas.",
+          "Proyecto final de la materia Fotografía 1: una serie en blanco y negro de 18 fotografías de paisaje andino en los alrededores de Quito, tomadas en la Reserva Ecológica Antisana, el Parque Nacional Cotopaxi y la Reserva Ecológica Los Ilinizas.",
+          "Inspirada en la fotografía de paisaje de Ansel Adams, la serie busca mostrar la belleza natural de la región y la majestuosidad de los volcanes que rodean la ciudad: páramos, cumbres nevadas, bosques y valles bajo nubes cambiantes.",
           "Las fotografías fueron tomadas con una cámara Nikon 1 V1 y un lente Nikkor 10–30 mm, con posproducción en Lightroom y Photoshop."
         ],
         "en": [
-          "Final project for the Photography 1 course: a black-and-white series of 18 Andean landscape photographs taken around Quito, Ecuador. It moves through the páramo grasslands, snow-capped volcanoes, forests and valleys of the Antisana Ecological Reserve, Cotopaxi National Park and Los Ilinizas Ecological Reserve.",
+          "Final project for the Photography 1 course: a black-and-white series of 18 Andean landscape photographs taken around Quito, Ecuador, in the Antisana Ecological Reserve, Cotopaxi National Park and Los Ilinizas Ecological Reserve.",
+          "Inspired by Ansel Adams's landscape photography, the series sets out to show the region's natural beauty and the majesty of the volcanoes that surround the city: páramo grasslands, snow-capped peaks, forests and valleys under shifting clouds.",
           "Shot on a Nikon 1 V1 with a Nikkor 10–30 mm lens, and post-produced in Lightroom and Photoshop."
         ]
       },
@@ -107,8 +109,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Cloudy valley between two dark hills, with power poles crossing the páramo",
-            "es": "Valle nublado entre dos colinas oscuras, con postes de luz que cruzan el páramo"
+            "en": "Cloudy valley between two dark hills, with power poles crossing the páramo, in the Antisana Ecological Reserve",
+            "es": "Valle nublado entre dos colinas oscuras, con postes de luz que cruzan el páramo, en la Reserva Ecológica Antisana"
           }
         },
         {
@@ -116,8 +118,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Two tall pine trees against a bright cloudy sky",
-            "es": "Dos pinos altos frente a un cielo luminoso y nublado"
+            "en": "Two tall pine trees against a bright cloudy sky, in Cotopaxi National Park",
+            "es": "Dos pinos altos frente a un cielo luminoso y nublado, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -125,8 +127,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Dense forest seen through tree trunks and branches",
-            "es": "Bosque denso visto entre troncos y ramas"
+            "en": "Dense forest seen through tree trunks and branches, in Cotopaxi National Park",
+            "es": "Bosque denso visto entre troncos y ramas, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -134,8 +136,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Tufts of páramo grass and a rocky gully under a cloudy sky",
-            "es": "Pajonal del páramo y una quebrada rocosa bajo un cielo nublado"
+            "en": "Tufts of páramo grass and a rocky gully under a cloudy sky, in Cotopaxi National Park",
+            "es": "Pajonal del páramo y una quebrada rocosa bajo un cielo nublado, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -143,8 +145,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Snow-capped volcano peak framed by dark vegetation and clouds",
-            "es": "Cumbre nevada de un volcán enmarcada por vegetación oscura y nubes"
+            "en": "Snow-capped volcano peak framed by dark vegetation and clouds, in Cotopaxi National Park",
+            "es": "Cumbre nevada de un volcán enmarcada por vegetación oscura y nubes, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -152,8 +154,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Snow-capped volcano rising above a plain, with clouds on its slopes",
-            "es": "Volcán nevado que se alza sobre una llanura, con nubes en sus laderas"
+            "en": "Snow-capped volcano rising above a plain, with clouds on its slopes, in Cotopaxi National Park",
+            "es": "Volcán nevado que se alza sobre una llanura, con nubes en sus laderas, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -161,8 +163,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Wide plain with scattered rocks and distant mountains under light clouds",
-            "es": "Amplia llanura con rocas dispersas y montañas lejanas bajo nubes ligeras"
+            "en": "Wide plain with scattered rocks and distant mountains under light clouds, in Cotopaxi National Park",
+            "es": "Amplia llanura con rocas dispersas y montañas lejanas bajo nubes ligeras, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -170,8 +172,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Jagged mountain ridge above a dry grassland",
-            "es": "Cresta montañosa escarpada sobre un pastizal seco"
+            "en": "Jagged mountain ridge above a dry grassland, in Cotopaxi National Park",
+            "es": "Cresta montañosa escarpada sobre un pastizal seco, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -179,8 +181,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Snow-covered volcano summit above a rocky, barren slope",
-            "es": "Cumbre nevada de un volcán sobre una ladera rocosa y árida"
+            "en": "Snow-covered volcano summit above a rocky, barren slope, in Cotopaxi National Park",
+            "es": "Cumbre nevada de un volcán sobre una ladera rocosa y árida, en el Parque Nacional Cotopaxi"
           }
         },
         {
@@ -188,8 +190,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Snowy peak between green hills and trees under an overcast sky",
-            "es": "Pico nevado entre colinas verdes y árboles bajo un cielo encapotado"
+            "en": "Snowy peak between green hills and trees under an overcast sky, in Los Ilinizas Ecological Reserve",
+            "es": "Pico nevado entre colinas verdes y árboles bajo un cielo encapotado, en la Reserva Ecológica Los Ilinizas"
           }
         },
         {
@@ -197,8 +199,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Fields and a fence line leading to a distant snow-capped volcano",
-            "es": "Campos y una cerca que conducen a un volcán nevado a lo lejos"
+            "en": "Fields and a fence line leading to a distant snow-capped volcano, in Los Ilinizas Ecological Reserve",
+            "es": "Campos y una cerca que conducen a un volcán nevado a lo lejos, en la Reserva Ecológica Los Ilinizas"
           }
         },
         {
@@ -206,8 +208,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Snow-capped volcano behind rolling hills and farmland, among clouds",
-            "es": "Volcán nevado detrás de colinas onduladas y campos de cultivo, entre nubes"
+            "en": "Snow-capped volcano behind rolling hills and farmland, among clouds, in Los Ilinizas Ecological Reserve",
+            "es": "Volcán nevado detrás de colinas onduladas y campos de cultivo, entre nubes, en la Reserva Ecológica Los Ilinizas"
           }
         },
         {
@@ -215,8 +217,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Rocky peaks emerging from the clouds behind tall páramo grass",
-            "es": "Picos rocosos que emergen entre las nubes detrás del pajonal"
+            "en": "Rocky peaks emerging from the clouds behind tall páramo grass, in Los Ilinizas Ecological Reserve",
+            "es": "Picos rocosos que emergen entre las nubes detrás del pajonal, en la Reserva Ecológica Los Ilinizas"
           }
         },
         {
@@ -224,8 +226,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Footpath through páramo grass toward cloud-covered peaks",
-            "es": "Sendero entre el pajonal hacia picos cubiertos de nubes"
+            "en": "Footpath through páramo grass toward cloud-covered peaks, in Los Ilinizas Ecological Reserve",
+            "es": "Sendero entre el pajonal hacia picos cubiertos de nubes, en la Reserva Ecológica Los Ilinizas"
           }
         },
         {
@@ -233,8 +235,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Close-up of páramo plants in front of a vast mountain slope",
-            "es": "Primer plano de plantas del páramo frente a una extensa ladera montañosa"
+            "en": "Close-up of páramo plants in front of a vast mountain slope, in Los Ilinizas Ecological Reserve",
+            "es": "Primer plano de plantas del páramo frente a una extensa ladera montañosa, en la Reserva Ecológica Los Ilinizas"
           }
         },
         {
@@ -242,8 +244,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Twin mountain peaks above a valley of fields and small houses",
-            "es": "Dos picos montañosos sobre un valle de campos y pequeñas casas"
+            "en": "Twin mountain peaks above a valley of fields and small houses, in Los Ilinizas Ecological Reserve",
+            "es": "Dos picos montañosos sobre un valle de campos y pequeñas casas, en la Reserva Ecológica Los Ilinizas"
           }
         },
         {
@@ -251,8 +253,8 @@
           "w": 1800,
           "h": 1205,
           "alt": {
-            "en": "Grassy slope with a wire fence overlooking a wide valley and clouds",
-            "es": "Ladera con pajonal y una cerca de alambre sobre un amplio valle y nubes"
+            "en": "Grassy slope with a wire fence overlooking a wide valley and clouds, in the Antisana Ecological Reserve",
+            "es": "Ladera con pajonal y una cerca de alambre sobre un amplio valle y nubes, en la Reserva Ecológica Antisana"
           }
         },
         {
@@ -260,8 +262,8 @@
           "w": 1800,
           "h": 318,
           "alt": {
-            "en": "Panorama of the Andean highlands under a wide sky",
-            "es": "Panorámica de la sierra andina bajo un cielo amplio"
+            "en": "Panorama of the Andean highlands under a wide sky, in Cotopaxi National Park",
+            "es": "Panorámica de la sierra andina bajo un cielo amplio, en el Parque Nacional Cotopaxi"
           }
         }
       ]
