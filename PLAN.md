@@ -1,190 +1,171 @@
 # Portfolio — Development Plan
 
-Personal portfolio for Martín Burneo Romero, Interactive Media Design student at Universidad San Francisco de Quito (USFQ).
+Personal portfolio for Martin Burneo Romero, Interactive Media Design student at Universidad San Francisco de Quito (USFQ).
 
 **Decisions made**
 | Topic | Decision |
 |---|---|
 | Stack | Plain **HTML + CSS + JavaScript**, with no framework and no build step |
 | Languages | **English + Spanish**, with a language switch (EN/ES) in the header |
-| Hosting | **GitHub Pages** from `https://github.com/martinburneor/Portfolio`, live at `https://martinburneor.github.io/Portfolio/` |
-| Videos | **Embedded from YouTube** (uploading them is a to-do) |
-| CV | EN + ES, source files in `docs/CV/*.docx`, published as PDF downloads |
+| Hosting | **GitHub Pages** from `https://github.com/martinburneor/Portfolio` (branch `main`, folder **`/ (root)`**), live at `https://martinburneor.github.io/Portfolio/` |
+| Folder roles | Site code lives at the **repo root**. `docs/` holds **only documents and source material** (CVs, original project files) |
+| Videos | **Embedded from YouTube** |
+| CV | EN + ES, `docs/CV/*.docx` (source) + `*.pdf` (linked from the site) |
 | Project types | Photography, Video, Websites (live link or screenshots only), Videogames |
 
 ---
 
-## 1. Current assets
+## 1. Assets
 
-| Path | Content | Action |
+| Path | Content | Status |
 |---|---|---|
-| `docs/proyectos/FinalFoto/` | 18 B&W landscape photos, 1–2 MB each | Export web versions: large (~2000px) and thumbnail (~800px) |
-| `docs/proyectos/Mediosemestre_V&M/` | 2 videos, `*_Salud.mp4` (21 MB) | **TO-DO:** upload to YouTube. Then keep the `.mp4` files out of git |
-| `docs/CV/CV_Martin_Burneo_Romero_EN.docx` / `_ES.docx` | CVs | Export to PDF (Word is installed, so this can be scripted) |
+| `docs/proyectos/fotografia-final/` | 18 B&W original photos (not committed) | ✅ Web versions in `assets/projects/fotografia-final/` |
+| `docs/proyectos/salud-video/` | 2 original `.mp4` files (not committed) | ✅ On YouTube (`yHUcEdb2cCQ`, `Xwp_ap3dQSw`), posters in `assets/projects/salud-video/` |
+| `docs/CV/` | CV EN/ES, `.docx` + `.pdf` | ✅ Linked from About page, footer and home |
 
 ---
 
 ## 2. Architecture
 
 ### Hosting setup
-- GitHub Pages → **Deploy from a branch** → `main` / **`/docs` folder**. The `docs/` folder *is* the website, so no build step or Actions workflow is needed.
-- The site lives under `/Portfolio/`, so **every link and asset path must be relative** (`css/styles.css`, never `/css/styles.css`).
+- GitHub Pages → **Deploy from a branch** → `main` / **`/ (root)`**.
+- The site lives under `/Portfolio/`, so **every link and asset path must be relative** (`css/styles.css`, never `/css/styles.css`). The only exception is `404.html`, which uses `/Portfolio/...` because it can be served at any URL depth.
 - GitHub Pages is **case-sensitive**: `Foto_1.JPG` ≠ `foto_1.jpg`. Use lowercase, hyphenated file names with no spaces, accents or `&`.
-
-> ⚠️ **Access:** the GitHub CLI on this computer is logged in as `MBurneoestud`, which only has **read** access to `martinburneor/Portfolio`. Before the first push, either log in as `martinburneor` (`gh auth login`) or add `MBurneoestud` as a collaborator with write access.
+- `.nojekyll` makes GitHub serve the files exactly as they are.
 
 ### File structure
 ```
 portafolio/
-├─ PLAN.md
-├─ README.md
-├─ .gitignore                  ← *.mp4, raw exports, .psd, Thumbs.db, ~$*.docx
-└─ docs/                       ← published website root
-   ├─ index.html               Home: intro + featured projects
-   ├─ projects.html            All projects + category filter
-   ├─ project.html             ONE template for every project → project.html?id=fotografia-final
-   ├─ about.html               Bio, skills/tools, education, CV downloads
-   ├─ 404.html
-   ├─ css/
-   │  └─ styles.css            design tokens (colors, type, spacing) + layout
-   ├─ js/
-   │  ├─ i18n.js               language switch
-   │  ├─ projects.js           renders cards, filter and project page from JSON
-   │  ├─ gallery.js            lightbox (keyboard + swipe)
-   │  └─ main.js               nav, mobile menu, shared header/footer
-   ├─ data/
-   │  └─ projects.json         all project info, in both languages
-   ├─ lang/
-   │  ├─ en.json               UI text (menu, buttons, headings)
-   │  └─ es.json
-   ├─ img/                     logo, profile photo, favicon, og-image
-   ├─ CV/
-   │  ├─ CV_Martin_Burneo_Romero_EN.pdf
-   │  └─ CV_Martin_Burneo_Romero_ES.pdf
-   └─ proyectos/
-      ├─ fotografia-final/     (renamed from FinalFoto)
-      │  ├─ thumbs/  01.jpg …
-      │  └─ full/    01.jpg …
-      └─ salud-video/          (renamed from Mediosemestre_V&M, poster image only)
+├─ index.html            Home: name, statement, panorama, featured projects, short bio
+├─ projects.html         All projects + category filter (?cat=photo|video|web|game)
+├─ project.html          ONE template for every project → project.html?id=<id>
+├─ about.html            Bio, education, experience, awards, skills, CV downloads
+├─ 404.html
+├─ css/styles.css        design tokens (colors, type, spacing) + all styles
+├─ js/
+│  ├─ lang-early.js      hides text until Spanish loads (no flash of English)
+│  ├─ i18n.js            language switch (t(), loc(), data-i18n)
+│  ├─ main.js            shared header/footer, social links, CV links  ← edit SITE here
+│  ├─ projects.js        cards, filter, project page (gallery, YouTube, links)
+│  └─ gallery.js         fullscreen lightbox (arrows, Esc, swipe)
+├─ data/projects.json    ALL project content, in EN + ES
+├─ lang/en.json, es.json interface text
+├─ assets/
+│  ├─ img/               favicon, og-image (link preview)
+│  └─ projects/<id>/     web-ready images: full/ (≤2000px) + thumbs/ (≤800px)
+├─ tools/optimize-images.mjs   dev tool: originals → web images
+├─ docs/                 documents only: CV/, proyectos/ (originals, mostly git-ignored)
+├─ package.json          dev tooling only (sharp, local server)
+├─ PLAN.md, README.md
+└─ .gitignore, .nojekyll
 ```
 
 ### How projects work (data-driven)
-Every project is one entry in `data/projects.json`. JavaScript builds the cards, the filter and the project page from it, so **adding a project = add an image folder + add a JSON entry**. No HTML to copy.
+Every project is one entry in `data/projects.json`, and the array order is the display order. JavaScript builds the cards, the filter and the project page from it. No HTML to copy.
 
-```json
+```jsonc
 {
-  "id": "fotografia-final",
-  "type": "photo",
-  "year": 2024,
-  "featured": true,
-  "cover": "proyectos/fotografia-final/thumbs/01.jpg",
-  "title":       { "en": "Final Photography Project", "es": "Proyecto Final de Fotografía" },
-  "course":      { "en": "Photography", "es": "Fotografía" },
-  "description": { "en": "…", "es": "…" },
-  "role":        { "en": "Photography & editing", "es": "Fotografía y edición" },
-  "tools": ["Lightroom"],
-  "images": ["01.jpg", "02.jpg", "…"],
-  "youtube": null,
-  "link": null,
-  "confidential": false
+  "id": "my-project",                      // URL: project.html?id=my-project, image folder name
+  "categories": ["web"],                   // photo | video | web | game (first one shows on the card)
+  "year": 2026,
+  "featured": true,                        // shown on the home page (max 6)
+  "confidential": false,                   // true → "Private project · in development" badge
+  "title":       { "en": "…", "es": "…" },
+  "course":      { "en": "…", "es": "…" }, // optional
+  "role":        { "en": "…", "es": "…" }, // optional
+  "tools": ["Figma", "React"],             // optional
+  "cover": "assets/projects/my-project/thumbs/01.jpg",
+  "coverAlt":    { "en": "…", "es": "…" },
+  "description": { "en": ["Paragraph 1", "Paragraph 2"], "es": ["…", "…"] },
+  "videos": [ { "youtube": "VIDEO_ID", "title": { "en": "…", "es": "…" }, "poster": "optional.jpg" } ],
+  "images": [ { "file": "01.jpg", "w": 1800, "h": 1205, "alt": { "en": "…", "es": "…" } } ],
+  "links":  [ { "url": "https://…", "label": { "en": "Visit site", "es": "Ver sitio" } } ]
 }
 ```
+Leave out any field that doesn't apply: `videos`, `images`, `links`, `course`, `role` and `tools` are all optional.
 
 ### What each project type shows
-| Type | Display | Notes |
+| Type | Fields to use | Notes |
 |---|---|---|
-| **Photo** | Grid gallery + fullscreen lightbox | Lazy-loaded thumbnails, full size opens on click |
-| **Video** | YouTube embed via `youtube-nocookie.com` | Shows a thumbnail first and loads the player only on click (faster, more private) |
-| **Website: public** | Screenshots + "Visit site" button (`link`) | Optional mobile/desktop mockups |
-| **Website: confidential** | Screenshots only, `"confidential": true` shows an "In development / private" label | **Inventory system (university equipment rental):** use fake/demo data in the screenshots and blur names, emails, IDs and URLs. No live link, no repo link |
-| **Videogame** | Gameplay video (YouTube) + screenshots + "Play" button | Host playable builds on **itch.io** (free) and link or embed them. Unity WebGL builds are often too heavy for the repo |
+| **Photo** | `images` | Grid + lightbox. Images wider than 2.2:1 (panoramas) span the full row |
+| **Video** | `videos` | YouTube thumbnail first; the player (`youtube-nocookie.com`) loads only on click |
+| **Website: public** | `images` (screenshots) + `links` | First link is a filled button, the rest are outlined |
+| **Website: confidential** | `images` + `"confidential": true`, **no links** | **Inventory system:** fake/demo data in screenshots, blur names, emails, IDs and URLs |
+| **Videogame** | `videos` (gameplay) + `images` + `links` (itch.io) | Host playable builds on itch.io; WebGL builds are too heavy for the repo |
 
-### Bilingual approach (language switch)
-- An **EN | ES** toggle in the header, using hand-written translations rather than Google Translate. Machine translation would garble design vocabulary and look unprofessional, and the toggle is instant with no third-party scripts.
-- UI text: elements carry `data-i18n="nav.projects"` and their text comes from `lang/en.json` / `lang/es.json`.
-- Project text: the `{ "en": …, "es": … }` fields in `projects.json`.
-- First visit uses the browser language (`navigator.language`). The choice is saved in `localStorage` and sets `<html lang="…">`.
-- The CV download button points to the PDF in the active language.
-- Optional extra: a Google Translate widget for other languages. Not recommended.
+### Bilingual approach
+- **EN | ES** switch in the header, using hand-written translations (no machine translation).
+- Interface text: `data-i18n="key"` → `lang/en.json` / `lang/es.json`. Attributes: `data-i18n-attr="alt:key"`.
+- Project text: `{ "en": …, "es": … }` fields in `projects.json`.
+- Language order: `?lang=es` in the URL > saved choice > browser language > English.
+- CV buttons always point to the PDF in the active language.
 
-### Images (no build tool, so optimize before committing)
-- Export from Lightroom/Photoshop, or with [Squoosh](https://squoosh.app) (free):
-  - `full/`: 2000px long edge, JPG quality ~80 (≈300–500 KB)
-  - `thumbs/`: 800px long edge (≈80–120 KB)
-- Optional helper: a small local Node script that does this in bulk. It's a dev tool only and the site stays plain HTML.
-- Every image gets `alt` text, plus `loading="lazy"`, `width` and `height` attributes.
-
----
-
-## 3. Site pages
-
-| Page | Content |
-|---|---|
-| **Home** | Name, one-line statement (EN/ES), 3–6 featured projects, link to all work |
-| **Projects** | Grid of all projects, filter: All / Photography / Video / Web / Games |
-| **Project** | Title, meta (course, year, role, tools), hero, concept text, gallery or video or links, previous/next |
-| **About** | Photo, bio, skills & software, education (USFQ), CV EN/ES download |
-| **Footer (all pages)** | Email, LinkedIn, Instagram, Behance/itch.io/GitHub, language switch |
-| **404** | Friendly "not found" page with a link home |
+### Images
+```bash
+# 1. Put originals in docs/proyectos/<id>/
+# 2. Run:
+npm run images -- <id>
+# 3. Paste the printed "images" array into data/projects.json and write the alt texts
+```
+The originals of `fotografia-final` are git-ignored. For a new project, add its originals to `.gitignore` too if they are large.
 
 ---
 
-## 4. Phases
+## 3. Phases
 
-### Phase 0: Setup
-- [ ] Fix GitHub access (see the ⚠️ note above)
-- [ ] `git init`, `.gitignore`, connect the remote `martinburneor/Portfolio`, first commit
-- [ ] Rename the project folders (`FinalFoto` → `fotografia-final`, `Mediosemestre_V&M` → `salud-video`)
-- [ ] Convert the CVs to PDF
-- [ ] Placeholder `docs/index.html`, push, enable Pages (`main` / `/docs`), confirm the URL loads
+### Phase 0: Setup ✅
+- [x] GitHub access (collaborator)
+- [x] `git init`, `.gitignore`, remote, first commit
+- [x] Rename project folders, CVs to PDF
+- [x] GitHub Pages enabled
 
 ### Phase 1: Content (your part)
-- [ ] **TO-DO: upload both `Salud` videos to YouTube** (Public or Unlisted) and copy the video IDs
-- [ ] Per project: title, course, year, role, tools, 1–3 paragraph description, **in EN and ES**
-- [ ] Choose the cover image for each project
-- [ ] Bio (EN/ES), profile photo, social links, contact email
-- [ ] Inventory system: anonymized screenshots
-- [ ] Videogames: gameplay videos, screenshots, itch.io pages
+- [x] Upload both `Salud` videos to YouTube
+- [ ] **Review the draft project texts** in `data/projects.json` (see "To verify" below)
+- [ ] Profile photo for the About page
+- [ ] Social links (LinkedIn, Instagram, Behance, itch.io): add them in `js/main.js` → `SITE`
+- [ ] Inventory system: anonymized screenshots + EN/ES text
+- [ ] Videogames: gameplay videos (YouTube), screenshots, itch.io pages
 - [ ] Other websites: URLs + screenshots
+- [ ] Other photography and video projects
 
-### Phase 2: Visual design
-- [ ] Moodboard (3–5 reference portfolios)
-- [ ] Wordmark/logo, 2 typefaces (Google Fonts), palette. The B&W photography suggests a monochrome base with one accent color
-- [ ] Figma wireframes: home, projects, project page, about, plus mobile versions
-- [ ] Interaction details: card hover, page fade transitions, lightbox; respect `prefers-reduced-motion`
+**To verify (drafts written from the CV and the files):**
+- Photography project: real title? Course name? Tools (camera, Lightroom/Photoshop)?
+- Health clips: your exact role, tools (After Effects / Premiere?), and whether "School of Medicine" is the right wording
 
-### Phase 3: Build
-- [ ] `styles.css`: tokens, typography, grid, responsive breakpoints, dark-friendly palette
-- [ ] Shared header/footer + mobile menu
-- [ ] `i18n.js` + `en.json` / `es.json`
-- [ ] `projects.json` with the first two projects
-- [ ] Home + Projects page (cards, filter)
-- [ ] `project.html` template: photo gallery, YouTube embed, website, game variants
-- [ ] Lightbox (arrows, Esc, swipe)
-- [ ] About page + CV buttons
-- [ ] 404 page
+### Phase 2: Visual design (base built, ready for your adjustments)
+- [x] Base identity: monochrome palette + CV red accent, Space Grotesk + Inter, light/dark mode
+- [ ] Personal wordmark/logo (currently text "Martin Burneo." and an "MB" favicon)
+- [ ] Adjust tokens at the top of `css/styles.css` (colors, fonts, spacing) to your own design
+
+### Phase 3: Build ✅
+- [x] `styles.css`: tokens, typography, grid, responsive, light/dark
+- [x] Shared header/footer, language switch
+- [x] `i18n.js` + `en.json` / `es.json`
+- [x] `projects.json` with the first two projects
+- [x] Home, Projects (filter), Project template (gallery, YouTube, links, confidential badge, prev/next)
+- [x] Lightbox (arrows, Esc, swipe, counter, captions)
+- [x] About page + CV buttons, 404 page
+- [x] Image optimizer script
 
 ### Phase 4: Polish
-- [ ] Test on phone, tablet and desktop in Chrome, Safari and Firefox
-- [ ] Accessibility: alt text, keyboard navigation, focus styles, contrast
-- [ ] SEO/sharing: `<title>`, meta description, Open Graph image (link previews on WhatsApp/LinkedIn), favicon, `hreflang`
-- [ ] Lighthouse 90+ (image sizes, lazy loading)
-- [ ] Check every link works under `/Portfolio/` (relative paths)
+- [ ] Test on real phones (iOS Safari, Android Chrome) and Firefox
+- [ ] Lighthouse audit (performance, accessibility, SEO)
+- [ ] Keyboard-only walkthrough (tab order, lightbox focus)
+- [ ] Check link previews (WhatsApp/LinkedIn) once live
 
 ### Phase 5: Launch & maintenance
 - [ ] Share the link on LinkedIn, Instagram and the USFQ profile
 - [ ] Optional: free analytics (GoatCounter), custom domain later
-- [ ] **Adding a project:** create `docs/proyectos/<id>/` with images, add an entry to `projects.json`, then `git push`. Live in about 1 minute
 
 ---
 
-## 5. Daily workflow
+## 4. Daily workflow
 ```bash
-# preview locally (any of these):
-#   VS Code "Live Server" extension, or
-npx serve docs
+npm install          # first time only (installs the image tool)
+npm run serve        # preview at http://localhost:4321
 git add .
 git commit -m "Add project: …"
-git push          # GitHub Pages republishes automatically
+git push             # GitHub Pages republishes in ~1 minute
 ```
-Note: opening the HTML files with a double-click (`file://`) won't load the JSON files. Always use a local server.
+Opening the HTML files by double-click (`file://`) won't load the JSON data. Always use the local server (or VS Code "Live Server").

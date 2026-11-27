@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Martin Burneo Romero</title>
+  <meta name="description" content="Portfolio of Martin Burneo Romero, Interactive Media Design student at Universidad San Francisco de Quito: photography, video, motion graphics and web.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Martin Burneo Romero — Portfolio">
+  <meta property="og:description" content="Interactive Media Design · USFQ. Photography, video, motion graphics and web.">
+  <meta property="og:url" content="https://martinburneor.github.io/Portfolio/">
+  <meta property="og:image" content="https://martinburneor.github.io/Portfolio/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/lang-early.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/projects.js"></script>
+</head>
+<body data-page="home" data-title-key="title.home">
+  <main id="main">
+    <section class="container hero">
+      <p class="eyebrow reveal" data-i18n="home.eyebrow">Interactive Media Design · USFQ</p>
+      <h1 class="hero-title reveal" style="--i:1">Martin Burneo Romero</h1>
+      <p class="hero-statement reveal" style="--i:2" data-i18n="home.statement">Designer working across photography, video, motion graphics and the web, based in Quito, Ecuador.</p>
+      <div class="hero-banner reveal" style="--i:3">
+        <img src="assets/projects/fotografia-final/full/18.jpg" width="1800" height="318" fetchpriority="high"
+             alt="Black-and-white panorama of the Andean highlands under a wide cloudy sky" data-i18n-attr="alt:home.bannerAlt">
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="home.featured">Selected work</h2>
+        <a class="link-arrow" href="projects.html" data-i18n="home.viewAll">View all projects</a>
+      </div>
+      <div class="card-grid" id="featured"></div>
+    </section>
+
+    <section class="container section">
+      <div class="intro-grid">
+        <p class="eyebrow" data-i18n="home.introEyebrow">About</p>
+        <div>
+          <p class="lead" data-i18n="home.introLead">Interactive Media Design student in my 7th semester at Universidad San Francisco de Quito.</p>
+          <p data-i18n="home.introText">I have hands-on experience in video editing, motion graphics, photography and web development, and I spent an academic year on exchange in Japan.</p>
+          <div class="btn-row">
+            <a class="btn" href="about.html" data-i18n="home.aboutLink">More about me</a>
+            <a class="btn btn--ghost" data-cv-link target="_blank" rel="noopener" data-i18n="home.cvLink">Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

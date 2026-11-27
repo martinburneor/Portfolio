@@ -1,0 +1,13 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "description": "Dev tooling only. The site itself is plain HTML/CSS/JS with no build step.",
+  "type": "module",
+  "scripts": {
+    "images": "node tools/optimize-images.mjs",
+    "serve": "npx http-server -c-1 -p 4321 ."
+  },
+  "devDependencies": {
+    "sharp": "^0.34.1"
+  }
+}
