@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "images": "node tools/optimize-images.mjs",
+    "check": "node tools/check-content.mjs",
     "serve": "npx http-server -c-1 -p 4321 ."
   },
   "devDependencies": {

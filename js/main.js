@@ -14,7 +14,19 @@ export const SITE = {
     en: 'docs/CV/CV_Martin_Burneo_Romero_EN.pdf',
     es: 'docs/CV/CV_Martin_Burneo_Romero_ES.pdf',
   },
+  // Visitor stats (optional, free, no cookies): create a site at https://www.goatcounter.com
+  // and put its code here, e.g. 'martinburneo' for martinburneo.goatcounter.com. Empty = off.
+  goatcounter: '',
 };
+
+function loadAnalytics() {
+  if (!SITE.goatcounter || location.hostname === 'localhost' || location.hostname === '127.0.0.1') return;
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = `https://${SITE.goatcounter}.goatcounter.com/count`;
+  document.head.append(s);
+}
 
 function renderHeader() {
   const page = document.body.dataset.page;
@@ -79,3 +91,4 @@ renderHeader();
 renderFooter();
 document.addEventListener('langchange', syncLangUI);
 initI18n();
+loadAnalytics();

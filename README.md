@@ -19,4 +19,5 @@ npm run serve    # http://localhost:4321
 1. Put the original images in `docs/proyectos/<id>/`
 2. `npm run images -- <id>` → creates `assets/projects/<id>/full` and `thumbs`
 3. Add an entry to `data/projects.json` (paste the printed `images` array, write EN/ES texts and alt texts)
-4. `git push`
+4. `npm run check` (validates content, updates sitemap.xml)
+5. `git push`
