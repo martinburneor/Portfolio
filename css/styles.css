@@ -29,7 +29,7 @@
   --line: #d9d6cf;
   --accent: #a3262a;          /* same red as the CV */
   --accent-fg: #ffffff;
-  --overlay: rgba(8, 8, 8, 0.985);
+  --overlay: #080808;
 
   --font-display: "Space Grotesk", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
@@ -260,22 +260,37 @@ html.i18n-pending [data-i18n] { visibility: hidden; }
 
 /* ---------- 7. Lightbox ---------- */
 .lightbox {
-  width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
-  background: var(--overlay); color: #fff;
+  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
+  background: var(--overlay); color: #fff; overflow: hidden;
 }
 .lightbox::backdrop { background: transparent; }
-.lightbox[open] { display: grid; grid-template-rows: auto 1fr auto; }
+.lightbox[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 .lightbox-bar { display: flex; justify-content: space-between; align-items: center; padding: var(--space-s) var(--gutter); font-size: var(--step--1); }
-.lightbox-stage { display: grid; place-items: center; min-height: 0; padding: 0 var(--gutter); touch-action: pan-y; }
-.lightbox-stage img { max-width: 100%; max-height: 100%; object-fit: contain; user-select: none; -webkit-user-drag: none; }
-.lightbox-caption { text-align: center; padding: var(--space-s) var(--gutter) var(--space-m); font-size: var(--step--1); color: #bbb; min-height: 3.5rem; }
+/* The image is positioned inside the stage so its max size always resolves to the stage box,
+   never overflowing into the caption row. Side insets leave room for the arrow buttons. */
+.lightbox-stage { position: relative; min-height: 0; touch-action: pan-y; }
+.lightbox-stage img {
+  position: absolute; inset: 0 calc(var(--gutter) + 64px); margin: auto;
+  width: auto; height: auto; max-width: calc(100% - 2 * (var(--gutter) + 64px)); max-height: 100%;
+  object-fit: contain; user-select: none; -webkit-user-drag: none;
+}
+.lightbox-caption { text-align: center; padding: var(--space-s) var(--gutter) var(--space-m); margin: 0; font-size: var(--step--1); color: #bbb; min-height: 3.5rem; }
 .lightbox button { background: none; border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; border-radius: 999px; }
 .lightbox-close { padding: 0.4em 1em; font-size: var(--step--1); }
-.lightbox-nav { position: absolute; top: 50%; translate: 0 -50%; width: 48px; height: 48px; font-size: 1.4rem; line-height: 1; background: rgba(0, 0, 0, 0.4) !important; }
+.lightbox-nav {
+  position: absolute; top: 50%; translate: 0 -50%; width: 48px; height: 48px; padding: 0;
+  display: grid; place-items: center; background: rgba(0, 0, 0, 0.4) !important;
+}
+.lightbox-nav svg { display: block; }
 .lightbox-nav:hover, .lightbox-close:hover { border-color: #fff; }
 .lightbox-prev { left: var(--gutter); }
 .lightbox-next { right: var(--gutter); }
-@media (max-width: 600px) { .lightbox-nav { top: auto; bottom: 1rem; translate: none; } }
+/* Phones: image uses the full width; arrows move to the caption row, on either side of the text */
+@media (max-width: 600px) {
+  .lightbox-stage img { inset: 0 var(--gutter); max-width: calc(100% - 2 * var(--gutter)); }
+  .lightbox-caption { padding-inline: calc(var(--gutter) + 56px); }
+  .lightbox-nav { top: auto; translate: none; bottom: calc(var(--space-m) - 6px); }
+}
 
 /* ---------- 8. Motion ---------- */
 @media (prefers-reduced-motion: no-preference) {

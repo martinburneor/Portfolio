@@ -6,6 +6,10 @@ import { t } from './i18n.js';
 
 let dialog, img, caption, counter, items = [], index = 0, opener = null;
 
+// Drawn icon instead of a ← → character: the arrow glyphs aren't in the site font,
+// so a fallback font with different metrics pushed them off-center.
+const chevron = (d) => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
 function build() {
   dialog = document.createElement('dialog');
   dialog.className = 'lightbox';
@@ -16,8 +20,8 @@ function build() {
     </div>
     <div class="lightbox-stage"><img alt=""></div>
     <p class="lightbox-caption"></p>
-    <button type="button" class="lightbox-nav lightbox-prev" data-i18n-attr="aria-label:gallery.prev">←</button>
-    <button type="button" class="lightbox-nav lightbox-next" data-i18n-attr="aria-label:gallery.next">→</button>`;
+    <button type="button" class="lightbox-nav lightbox-prev" data-i18n-attr="aria-label:gallery.prev">${chevron('M15 18l-6-6 6-6')}</button>
+    <button type="button" class="lightbox-nav lightbox-next" data-i18n-attr="aria-label:gallery.next">${chevron('M9 18l6-6-6-6')}</button>`;
   document.body.append(dialog);
 
   img = dialog.querySelector('.lightbox-stage img');
