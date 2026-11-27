@@ -22,7 +22,7 @@ function detect() {
 
 async function load(lang) {
   if (!dictionaries[lang]) {
-    const res = await fetch(`lang/${lang}.json`);
+    const res = await fetch(`lang/${lang}.json`, { cache: 'no-cache' }); // always check for edits
     dictionaries[lang] = await res.json();
   }
   return dictionaries[lang];

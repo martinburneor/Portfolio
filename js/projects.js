@@ -9,7 +9,8 @@ import { openLightbox } from './gallery.js';
 
 export const CATEGORIES = ['photo', 'video', 'web', 'game'];
 
-const dataPromise = fetch('data/projects.json')
+// 'no-cache' = ask the server if the file changed (fast 304 if not), so content edits show up right away
+const dataPromise = fetch('data/projects.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((d) => d.projects);
 
