@@ -123,7 +123,8 @@ The originals of `fotografia-final` are git-ignored. For a new project, add its 
 - [x] Upload both `Salud` videos to YouTube
 - [ ] **Review the draft project texts** in `data/projects.json` (see "To verify" below)
 - [ ] Profile photo for the About page
-- [ ] Social links (LinkedIn, Instagram, Behance, itch.io): add them in `js/main.js` → `SITE`
+- [x] LinkedIn
+- [ ] Other social links (Instagram, Behance, itch.io): add them in `js/main.js` → `SITE`
 - [ ] Inventory system: anonymized screenshots + EN/ES text
 - [ ] Videogames: gameplay videos (YouTube), screenshots, itch.io pages
 - [ ] Other websites: URLs + screenshots
@@ -149,10 +150,14 @@ The originals of `fotografia-final` are git-ignored. For a new project, add its 
 - [x] Image optimizer script
 
 ### Phase 4: Polish
-- [ ] Test on real phones (iOS Safari, Android Chrome) and Firefox
-- [ ] Lighthouse audit (performance, accessibility, SEO)
-- [ ] Keyboard-only walkthrough (tab order, lightbox focus)
-- [ ] Check link previews (WhatsApp/LinkedIn) once live
+- [x] Lighthouse audit on the live site (mobile): **99–100 in all four categories on every page** (first paint ≈0.9 s, LCP ≤1.7 s, no layout shift)
+- [x] Self-hosted fonts (removed the render-blocking Google Fonts request), eager-loaded first images
+- [x] Automated QA at 360 / 768 / 1366px: no console or network errors, no horizontal overflow, every image has alt text, one h1 per page, no broken internal links
+- [x] Keyboard: skip link first, visible focus outline, lightbox opens with Enter, ← → navigate, Esc closes and returns focus
+- [x] Language switch persists across pages; CV links follow the active language
+- [x] Tested WebP: no size gain for these grainy B&W photos, so the site stays on optimized JPG
+- [ ] Test on real phones (iOS Safari, Android Chrome) and Firefox (your part)
+- [ ] Check link previews by pasting the URL into WhatsApp / LinkedIn (your part)
 
 ### Phase 5: Launch & maintenance
 - [ ] Share the link on LinkedIn, Instagram and the USFQ profile
