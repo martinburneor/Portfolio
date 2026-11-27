@@ -34,6 +34,7 @@
 
   "project.back": "Todos los proyectos",
   "project.course": "Materia",
+  "project.client": "Cliente",
   "project.year": "Año",
   "project.role": "Rol",
   "project.tools": "Herramientas",

@@ -72,6 +72,7 @@ Every project is one entry in `data/projects.json`, and the array order is the d
   "confidential": false,                   // true → "Private project · in development" badge
   "title":       { "en": "…", "es": "…" },
   "course":      { "en": "…", "es": "…" }, // optional
+  "client":      { "en": "…", "es": "…" }, // optional (who the work was for)
   "role":        { "en": "…", "es": "…" }, // optional
   "tools": ["Figma", "React"],             // optional
   "cover": "assets/projects/my-project/thumbs/01.jpg",
@@ -132,7 +133,7 @@ The originals of `fotografia-final` are git-ignored. For a new project, add its 
 
 **To verify (drafts written from the CV and the files):**
 - Photography project: real title? Course name? Tools (camera, Lightroom/Photoshop)?
-- Health clips: your exact role, tools (After Effects / Premiere?), and whether "School of Medicine" is the right wording
+- ~~Health clips~~ ✅ confirmed and updated
 
 ### Phase 2: Visual design (base built, ready for your adjustments)
 - [x] Base identity: monochrome palette + CV red accent, Space Grotesk + Inter, light/dark mode

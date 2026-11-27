@@ -123,6 +123,7 @@ function renderProject(el, projects) {
 
   const meta = [
     ['project.course', loc(p.course)],
+    ['project.client', loc(p.client)],
     ['project.year', p.year],
     ['project.role', loc(p.role)],
     ['project.tools', (p.tools || []).join(', ')],

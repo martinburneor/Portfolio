@@ -15,24 +15,31 @@
         "en": "Video & Motion Graphics",
         "es": "Video & Motion Graphics"
       },
-      "role": {
-        "en": "Animation & editing",
-        "es": "Animación y edición"
+      "client": {
+        "en": "School of Medicine, USFQ",
+        "es": "Medicina, USFQ"
       },
-      "tools": [],
+      "role": {
+        "en": "Illustration & animation",
+        "es": "Ilustración y animación"
+      },
+      "tools": [
+        "Adobe Illustrator",
+        "Adobe After Effects"
+      ],
       "cover": "assets/projects/salud-video/poster-01.jpg",
       "coverAlt": {
         "en": "Animated illustration of a mother holding her baby next to a kitchen counter",
         "es": "Ilustración animada de una madre que sostiene a su bebé junto a la cocina"
       },
       "description": {
-        "en": [
-          "Two short animated health clips made for the community outreach project of the Video & Motion Graphics course at USFQ, where students produced promotional pieces for other areas of the university.",
-          "Both clips were selected by the School of Medicine for publication. One introduces complementary feeding for babies; the other reminds viewers that they don't have to go through difficult moments alone."
-        ],
         "es": [
-          "Dos clips animados cortos sobre salud, realizados para el proyecto de vinculación con la comunidad de la materia Video & Motion Graphics de la USFQ, en el que los estudiantes produjeron piezas promocionales para otras áreas de la universidad.",
-          "Ambos clips fueron elegidos por el área de Medicina para su publicación. Uno presenta la alimentación complementaria para bebés; el otro recuerda que nadie tiene por qué pasar por momentos difíciles a solas."
+          "Proyecto individual de medio semestre de la materia Video & Motion Graphics, realizado dentro del programa de vinculación con la comunidad de la USFQ. El área de Medicina actuó como cliente: entregó el guion, la locución, la paleta de color, las tipografías y las especificaciones de diseño, y cada estudiante produjo sus propios clips para distintas frases.",
+          "Dentro de esas pautas, diseñé e ilustré todos los elementos visuales en Illustrator y los animé en After Effects, en formato cuadrado para redes sociales. Los clips que se muestran aquí, sobre la alimentación complementaria en bebés y sobre no atravesar momentos difíciles a solas, fueron elegidos por Medicina para su publicación."
+        ],
+        "en": [
+          "Solo midterm project for the Video & Motion Graphics course, developed through USFQ's community outreach program. The School of Medicine acted as the client, providing the script, voice-over, color palette, fonts and design specifications, and each student produced their own clips for different phrases.",
+          "Working within those guidelines, I designed and illustrated every visual element in Illustrator and animated it in After Effects, in a square format for social media. The clips shown here, on complementary feeding for babies and on not going through difficult moments alone, were selected by the School of Medicine for publication."
         ]
       },
       "videos": [
