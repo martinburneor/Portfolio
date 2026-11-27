@@ -1,0 +1,21 @@
+# Video files are hosted on YouTube, not in the repo
+*.mp4
+*.mov
+
+# Original full-resolution photos (web-optimized versions get committed instead)
+docs/proyectos/fotografia-final/Burneo_M_Proyecto_Final_*
+
+# Design/source files
+*.psd
+*.ai
+*.aep
+*.prproj
+
+# Office temp files and OS junk
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Tooling
+node_modules/
